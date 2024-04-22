@@ -47,7 +47,18 @@ Great, now open your BP_XAIActor, and create your BP_RandomMoveXAITask inside on
 ![image](https://github.com/Dexied/XAIDemo/assets/33525453/6310fc93-e044-42ab-809d-4a64c86a7157)
 
 
+Great, expose NavMeshBoundsVolume to your location and press Play, your XAIActor should start running to a random location
 
+
+![line](https://github.com/Dexied/XAIDemo/assets/33525453/bb9fea0b-2af6-4197-8d05-245bec6d89cd)
+
+* XAITickableTaskObject - has Tick, so it is suitable for tasks that need it
+
+![image](https://github.com/Dexied/XAIDemo/assets/33525453/16816f5d-b9a8-41bc-a157-45065ba19143)
+
+![line](https://github.com/Dexied/XAIDemo/assets/33525453/bb9fea0b-2af6-4197-8d05-245bec6d89cd)
+
+**You can create as many XAITask as you want at the same time, just don't forget to deactivate them and delete them when you don't need them!**
 
 
 
