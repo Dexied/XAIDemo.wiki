@@ -1,0 +1,7 @@
+Create a new BlueprintClass inherited from "XAIActor":
+
+![image](https://github.com/Dexied/XAIDemo/assets/33525453/4ad8a96f-3c8b-44a1-b74c-24696046c1ef)
+
+Name it whatever you like, I'll call it "BP_XAIActor".
+
+![image](https://github.com/Dexied/XAIDemo/assets/33525453/380aeb0e-5a03-4f73-a12a-8a9ebfe95041)
