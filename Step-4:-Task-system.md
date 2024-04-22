@@ -17,3 +17,8 @@ You can also remove XAITask manually by calling DeactivateTask and then removing
 
 ![image](https://github.com/Dexied/XAIDemo/assets/33525453/1d21939a-3787-4a94-9f30-ff1e5d999bdd)
 
+
+You can also just temporarily turn off the XAITaskObject and turn it back on when you need it using the ActivateTask and DeactivateTask functions
+
+![image](https://github.com/Dexied/XAIDemo/assets/33525453/520c2dd7-8ca2-40b3-9d66-b49642b5d9ce)
+
