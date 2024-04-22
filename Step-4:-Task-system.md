@@ -22,7 +22,7 @@ There are two types, XAITaskObject and XAITickableTaskObject.
 * XAITaskObject has two functions - ActivateTask and DeactivateTask
 * XAITickableTaskObject - has an additional function TickTask
 
-![image](https://github.com/Dexied/XAIDemo/assets/33525453/8b9e4000-9e2f-44f9-b53a-83fffa43b8bb) ![image](https://github.com/Dexied/XAIDemo/assets/33525453/22277cf9-0e64-4bbb-8fe1-4be99bdec5ed)
+![image](https://github.com/Dexied/XAIDemo/assets/33525453/8b9e4000-9e2f-44f9-b53a-83fffa43b8bb)![image](https://github.com/Dexied/XAIDemo/assets/33525453/22277cf9-0e64-4bbb-8fe1-4be99bdec5ed)
 
 Let's create an XAITaskObject - to do this, create a new blueprint from the XAITaskObject class.
 You can name it whatever you want, I'll call it **BP_RandomMoveXAITaskObject**
