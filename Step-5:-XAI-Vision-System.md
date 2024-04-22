@@ -62,4 +62,28 @@ But you can change it, for example, if there is a target, we increase the freque
 
 ![image](https://github.com/Dexied/XAIDemo/assets/33525453/ec69c5a5-dac7-45db-882f-781057fd3345)
 
+![line](https://github.com/Dexied/XAIDemo/assets/33525453/dd8d31ad-a19c-42fb-91f5-7b08d2c79a95)
 
+By default XVisionComponent will not see the target, since inside the target you must connect the XAIVisionInterface
+
+For example, let's open our Player Character (in my case ThirdPerson Blueprint) and add an interface:
+
+Click "Class Settings"
+
+![image](https://github.com/Dexied/XAIDemo/assets/33525453/9f525f48-1dd4-4113-a32a-5bc4acbb9f31)
+
+Click "Add" and select XAIVisionInterface
+
+![image](https://github.com/Dexied/XAIDemo/assets/33525453/be59408b-b37e-4a97-b0c3-1a2342e62d56)
+
+Now you will have the GetXAIVisionPoints function
+
+![image](https://github.com/Dexied/XAIDemo/assets/33525453/b8540ddd-07a0-4b54-89ea-afb173e74b9e)
+
+Open it and let's make three points that XAIVision Component will see. Place points in order of importance. Higher priority points at the very beginning!
+
+![image](https://github.com/Dexied/XAIDemo/assets/33525453/f74746c5-a80d-4c12-9d00-0266fdc183b1)
+
+![line](https://github.com/Dexied/XAIDemo/assets/33525453/dd8d31ad-a19c-42fb-91f5-7b08d2c79a95)
+
+Great, now your AI will see your player
