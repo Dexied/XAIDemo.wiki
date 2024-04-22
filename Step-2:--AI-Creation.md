@@ -36,3 +36,15 @@ Select XAIMovementComponent in the Components tab and then in the Details pane y
 * CompressLinearVelocity - is used to compress data to reduce the load on the network!
 * LinearVelocityInterpSpeed - Used to smoothly change the linear velocity between received motion frames!
 * SyncAnglularVelocity, CompressAngularVelocity, AngularVelocityInterpSpeed - identical to LinearVelocity!
+
+![line](https://github.com/Dexied/XAIDemo/assets/33525453/e2ab5f89-abdb-4ada-a632-944c69866b3f)
+
+Click on ClassDefaults and in the Details pane you will see several XAIActor settings
+
+![image](https://github.com/Dexied/XAIDemo/assets/33525453/a1486343-1bad-4066-a838-e8947137a32a)
+
+![image](https://github.com/Dexied/XAIDemo/assets/33525453/b5016b77-1de3-43e2-bae8-7362c93e81c0)
+
+* DefaultXAITaskObjectClass - just a variable to quickly access your main Task, which you can use in CreateXAITaskObject
+* PathPointAcceptanceDistance - The distance at which your AI will count the intermediate point during MoveToLocation or MoveToActor
+* DrawDebugPath - If enabled, you will see debug lines and points during MoveToLocation or MoveToActor
