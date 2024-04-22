@@ -24,3 +24,42 @@ Select a component in the Components section and then you will see the settings 
 Example: 
 ![image](https://github.com/Dexied/XAIDemo/assets/33525453/7f417dfa-2283-4f73-ab48-0c906f340dbf)
 * bEnableDebug - If enabled, you will see XAIVision debug lines while playing the game!
+
+![line](https://github.com/Dexied/XAIDemo/assets/33525453/dd8d31ad-a19c-42fb-91f5-7b08d2c79a95)
+
+Also below you will see the delegates that are triggered when the target gets in range or is lost from them
+
+![image](https://github.com/Dexied/XAIDemo/assets/33525453/9fed477a-9cb9-4a36-ae01-05d207c5152d)
+
+![image](https://github.com/Dexied/XAIDemo/assets/33525453/a2b23052-3d76-4b3e-89d2-e0d673f0bdab)
+
+
+* OnTargetDetected - fires when a target is detected. Returns the Actor and the first visible point! XAIVision cannot detect multiple enemies, so it will only return the result of the first object that comes into view. You must write it using the SetAIVisionTarget function or call SetActorIgnoredForDetect
+
+![image](https://github.com/Dexied/XAIDemo/assets/33525453/aab8be6b-905e-4a4e-a62c-34652c5408e3)
+
+Later you can clear the list of ignored Actors if you need to
+
+![image](https://github.com/Dexied/XAIDemo/assets/33525453/23408c99-8931-4e77-8f4a-a0d47afaf4c2)
+
+
+* OnTargetLost - triggers when the observed target is lost from sight!
+* OnTargetUpdated - Called at the XAIVision tick rate when there is an AIVisionTarget set.
+
+![line](https://github.com/Dexied/XAIDemo/assets/33525453/dd8d31ad-a19c-42fb-91f5-7b08d2c79a95)
+
+By default, XAIVisionComponent is disabled and to enable or disable it, call Activate or Deactivate
+
+![image](https://github.com/Dexied/XAIDemo/assets/33525453/0cdc5c33-5fb2-40fb-b65c-3e9e006bd29b)
+
+![line](https://github.com/Dexied/XAIDemo/assets/33525453/dd8d31ad-a19c-42fb-91f5-7b08d2c79a95)
+
+Refresh rate depends on Component Tick Interval 
+
+![image](https://github.com/Dexied/XAIDemo/assets/33525453/b9b0d054-9955-475b-b1b4-ddc22e435ee2)
+
+But you can change it, for example, if there is a target, we increase the frequency, if not, then we decrease it
+
+![image](https://github.com/Dexied/XAIDemo/assets/33525453/ec69c5a5-dac7-45db-882f-781057fd3345)
+
+
