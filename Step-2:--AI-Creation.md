@@ -18,3 +18,6 @@ Select XAIMovementComponent in the Components tab and then in the Details pane y
 
 ![image](https://github.com/Dexied/XAIDemo/assets/33525453/cad2b8db-270f-49ee-a3c5-faac05fd66de)
 
+![line](https://github.com/Dexied/XAIDemo/assets/33525453/e2ab5f89-abdb-4ada-a632-944c69866b3f)
+
+* MaxWalkableAngle - 
