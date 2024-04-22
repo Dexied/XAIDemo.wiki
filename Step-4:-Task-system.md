@@ -22,12 +22,32 @@ There are two types, XAITaskObject and XAITickableTaskObject.
 * XAITaskObject has two functions - ActivateTask and DeactivateTask
 * XAITickableTaskObject - has an additional function TickTask
 
-![image](https://github.com/Dexied/XAIDemo/assets/33525453/8b9e4000-9e2f-44f9-b53a-83fffa43b8bb)![image](https://github.com/Dexied/XAIDemo/assets/33525453/22277cf9-0e64-4bbb-8fe1-4be99bdec5ed)
+![image](https://github.com/Dexied/XAIDemo/assets/33525453/8b9e4000-9e2f-44f9-b53a-83fffa43b8bb)
+![image](https://github.com/Dexied/XAIDemo/assets/33525453/22277cf9-0e64-4bbb-8fe1-4be99bdec5ed)
 
 Let's create an XAITaskObject - to do this, create a new blueprint from the XAITaskObject class.
 You can name it whatever you want, I'll call it **BP_RandomMoveXAITaskObject**
 
 ![image](https://github.com/Dexied/XAIDemo/assets/33525453/4c9838aa-6963-4092-a458-58a1cafbf76f)
+
+Open BP_RandomMoveXAITask and inside you can rewrite the ActivateTask and DeactivateTask functions:
+
+![image](https://github.com/Dexied/XAIDemo/assets/33525453/6a528e65-ed7f-4690-8e70-60fa6acc54a5)
+
+Let's create a new event and name it MoveAgain, inside it we'll write the logic of pathfinding and MoveToLocation functions:
+
+![image](https://github.com/Dexied/XAIDemo/assets/33525453/a64318a6-c863-4a6a-a662-0d0712b622de)
+
+Then connect on ActivateTask - MoveAgain event, and on DeactivateTask - clear the timer so that MoveTo is not called anymore
+
+![image](https://github.com/Dexied/XAIDemo/assets/33525453/b2263ebc-f158-44ef-8c7f-8857e39fade4)
+
+Great, now open your BP_XAIActor, and create your BP_RandomMoveXAITask inside on BeginPlay
+
+![image](https://github.com/Dexied/XAIDemo/assets/33525453/6310fc93-e044-42ab-809d-4a64c86a7157)
+
+
+
 
 
 
