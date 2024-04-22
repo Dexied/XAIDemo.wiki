@@ -1,0 +1,26 @@
+You can use any vision system for XAIActor, but I've additionally created a very simple and optimized vision system that can make it easier for you to spot enemies.
+
+If you want to use XAIVisionSystem, then open your XAIActor (in my case BP_XAIActor, which I created earlier) and add the XAIVisionComponent component: 
+
+![image](https://github.com/Dexied/XAIDemo/assets/33525453/3b9c902e-a148-47ea-86c1-bff1146eb6d5)
+
+![image](https://github.com/Dexied/XAIDemo/assets/33525453/c69344ff-e522-4509-9ad7-6b7f37c51591)
+
+![line](https://github.com/Dexied/XAIDemo/assets/33525453/dd8d31ad-a19c-42fb-91f5-7b08d2c79a95)
+
+Select a component in the Components section and then you will see the settings in the Details panel:
+
+![image](https://github.com/Dexied/XAIDemo/assets/33525453/ba9120e2-3e5c-413e-9ac0-4a774c52f46b)
+
+![image](https://github.com/Dexied/XAIDemo/assets/33525453/380ad825-5b70-4893-b0e1-24b53deed63b)
+
+* DetectSphereRadius - The area in which XAIVision will detect targets
+* LostSphereRadius - The area in which XAIVision will lose sight of the target
+* bEnableAngle - If enabled, only targets that are inside the cone will be detected
+* DetectAngle - The angle of the cone at which targets will be detected if bEnableAngle is enabled
+* LostAngle - The angle of the cone at which targets will be lost from view if bEnableAngle is enabled
+* DetectObjectTypes - ObjectTypes of objects to be detected
+* BlockObjectTypes - ObjectTypes of objects that will not allow vision to pass through, e.g. so that vision doesn't work through walls!
+Example: 
+![image](https://github.com/Dexied/XAIDemo/assets/33525453/7f417dfa-2283-4f73-ab48-0c906f340dbf)
+* bEnableDebug - If enabled, you will see XAIVision debug lines while playing the game!
