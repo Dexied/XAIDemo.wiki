@@ -1,0 +1,48 @@
+To make the rotation of your AIs more synchronized on server and client - you can make predicted rotation on each side (server, client). To do this you will need to disable bSyncRotation in XAIMovementComponent settings:
+
+![image](https://github.com/Dexied/XAIDemo/assets/33525453/72b121b7-c7cf-46ce-b0a5-31f891d284a9)
+
+Also set bOrientRotationToMovement to true:
+
+![image](https://github.com/Dexied/XAIDemo/assets/33525453/f625d34a-5847-4f26-863e-5b4c24161e6b)
+
+Now let's add a Multicast event that will set XAIAITarget to all participants of the game (server and clients). Also inside this event we will disable bOrientRotationToMovement if we have a Target, since we will later locally calculate the AI rotation
+
+![image](https://github.com/Dexied/XAIDemo/assets/33525453/af84173c-1705-4a0c-b432-47913f691ec5)
+
+Now let's make, when our AI has noticed the target, then we will call the Multicast event we created:
+
+![image](https://github.com/Dexied/XAIDemo/assets/33525453/87d9cf8a-49c5-4085-a6f3-19a41cfd4e6b)
+
+And when our AI loses sight of the target, we will call Multicast event with an empty value to have our AI re-enable bOrientRotationToMovement
+
+![image](https://github.com/Dexied/XAIDemo/assets/33525453/9106873d-223d-4e0c-8333-03a6b7b9915c)
+
+Now let's enable us XAIVisionComponent on BeginPlay on the server side, since later on the client we will locally calculate the visible point. Usually XAIVisionComponent is only active on the server side, for better performance on the clients!
+
+![image](https://github.com/Dexied/XAIDemo/assets/33525453/863acf14-3765-475c-ac4e-3c10c19e2df0)
+
+![line](https://github.com/Dexied/XAIDemo/assets/33525453/21d1ac7d-4880-4c9f-b962-4f47885725de)
+
+Now let's add this code on event tick in our XAIActor, below I will tell you more about how it works
+
+![image](https://github.com/Dexied/XAIDemo/assets/33525453/1b788ac6-5bba-4cdf-a7a1-a122f5c09a46)
+
+
+* When our AI sees the target, it will trigger a Multicast event that will disable bOrientRotationToMovement so that our AI doesn't turn to the direction of movement. We are disabling this parameter since we will now rotate the AI manually
+
+![image](https://github.com/Dexied/XAIDemo/assets/33525453/828e8e37-effa-4541-82fe-1a4ad910d457)
+
+
+* Now we will check if our TargetActor is valid, as we will rotate towards this TargetActor
+
+![image](https://github.com/Dexied/XAIDemo/assets/33525453/5f2898dc-b9d0-427d-ab0d-0a870414aba9)
+
+* Now let's call RotateTowardActorInterpolated to smoothly rotate our AI towards our TargetActor.
+
+![image](https://github.com/Dexied/XAIDemo/assets/33525453/1485c8cb-4cbd-401e-97cb-8f3c9c57a5b3)
+
+* You can use RotateTowardActor instead of RotateTowardActorInterpolated if you need instantaneous rotation
+
+![image](https://github.com/Dexied/XAIDemo/assets/33525453/d5e93337-38d8-4d02-9734-2f2b749d9eca)
+
