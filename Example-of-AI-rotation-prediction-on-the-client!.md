@@ -46,3 +46,8 @@ Now let's add this code on event tick in our XAIActor, below I will tell you mor
 
 ![image](https://github.com/Dexied/XAIDemo/assets/33525453/d5e93337-38d8-4d02-9734-2f2b749d9eca)
 
+![line](https://github.com/Dexied/XAIDemo/assets/33525453/21d1ac7d-4880-4c9f-b962-4f47885725de)
+
+Great, now you've set up a predicted AI rotation towards the target!
+
+
