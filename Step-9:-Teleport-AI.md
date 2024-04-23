@@ -1,4 +1,4 @@
-To teleport an XAIActor, you must call "RequestTeleport" after the SetActorLocation function.
+To teleport an XAIActor, you must call "RequestTeleport" on server side after the SetActorLocation function.
 
 ![image](https://github.com/Dexied/XAIDemo/assets/33525453/ebc8e658-8336-426c-bcc9-0af71d245596)
 
