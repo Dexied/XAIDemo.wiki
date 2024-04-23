@@ -50,4 +50,19 @@ Now let's add this code on event tick in our XAIActor, below I will tell you mor
 
 Great, now you've set up a predicted AI rotation towards the target!
 
+![line](https://github.com/Dexied/XAIDemo/assets/33525453/21d1ac7d-4880-4c9f-b962-4f47885725de)
+
+ADDITIONAL EXAMPLE: If you want your AI to turn towards the point it sees, you can do this on Tick:
+
+![image](https://github.com/Dexied/XAIDemo/assets/33525453/9073a541-1b00-43cc-a7e5-7247e2db82d2)
+
+* As you'll notice, there's code like this added here. Since our XAIVision was enabled only on the server side, we will manually fill the Point value in the structure on the client. With GetVisionPointForActor we can get the first visible point, no matter if our XAIVision is on or off!
+
+![image](https://github.com/Dexied/XAIDemo/assets/33525453/9fbbd64d-d0b5-4e3c-a815-674ebe4553da)
+
+* Now just like before we will manually rotate our AI if bOrientRotationToMovement is off. This time we will turn towards the location (instead of Actor as we did before)
+
+![image](https://github.com/Dexied/XAIDemo/assets/33525453/506fc3ee-cacc-497c-870b-fdcd2d8f5f05)
+
+Great, now your AI will turn towards the point it sees!
 
