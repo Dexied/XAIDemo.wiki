@@ -1,6 +1,6 @@
 In 5.4 for XAIActor there is a system that will reduce the frame rate of the SkeletalMeshComponent depending on distance! 
 
-**IMPORTANT: Disable this if you are going to use the AnimationBudgetAllocator**
+**IMPORTANT: Disable this if you are going to use SkeletalMeshComponentBudgeted from AnimationBudgetAllocator**
 
 ![line](https://github.com/user-attachments/assets/727aa78d-7a35-4c8c-9a5a-c0104ef81868)
 
