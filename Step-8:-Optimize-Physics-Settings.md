@@ -8,12 +8,7 @@ Find the physics settings here:
 ![image](https://github.com/user-attachments/assets/419fbd57-b4e0-4c20-98bb-59f610a29498)
 
 
-Turn on asynchronous physics (This is still an experimental feature, so it may create artifacts):
-
-![image](https://github.com/user-attachments/assets/659694e0-557e-48bb-818e-0c77c2be16a5)
-
-
-Then change Position Iterations to from 8 to 4 or less:
+Change Position Iterations to from 8 to 4 or less:
 
 ![image](https://github.com/user-attachments/assets/c3233617-519b-41a6-88d3-e5f2e7d8bd6b)
 
