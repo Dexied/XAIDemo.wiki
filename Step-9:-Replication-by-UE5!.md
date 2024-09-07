@@ -1,6 +1,8 @@
 XAI supports two motion replication options:
 
-XAI Sync and Replicated Movement. You cannot use both systems at the same time, you have to choose!
+XAI Sync and Replicated Movement. You cannot use both systems at the same time, you have to choose! 
+
+**IMPORTANT: IF YOU USING DEDICATED SERVER, USE UNREAL ENGINE REPLICATION (some problems detected for XAI Sync on dedicated server)**
 
 ![line](https://github.com/user-attachments/assets/0b9504f7-9a7f-45ec-8076-10686c8eff20)
 
