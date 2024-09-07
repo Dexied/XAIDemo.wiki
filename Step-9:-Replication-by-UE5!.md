@@ -4,7 +4,7 @@ XAI Sync and Replicated Movement. You cannot use both systems at the same time, 
 
 ![line](https://github.com/user-attachments/assets/0b9504f7-9a7f-45ec-8076-10686c8eff20)
 
-How to enable XAI Sync:
+**How to enable XAI Sync:**
 
 1) Open your XAIActor and go to ClassDefaults
 
@@ -28,7 +28,7 @@ enable bReplicates and disable bReplicateMovement, set NetUpdateFrequency 20
 
 ![line](https://github.com/user-attachments/assets/0b9504f7-9a7f-45ec-8076-10686c8eff20)
 
-How to Enable Unreal Engine Replicated Movement:
+**How to Enable Unreal Engine Replicated Movement:**
 
 1) Select XAIMovementComponent and go to details panel
 
@@ -49,4 +49,6 @@ How to Enable Unreal Engine Replicated Movement:
 As you see, you must enable bReplicateMovement, bReplicated, set NetUpdateFrequency 20, and set PhysicsReplicationMode to Default
 
 
+![line](https://github.com/user-attachments/assets/0b9504f7-9a7f-45ec-8076-10686c8eff20)
 
+Each system works well, test and see which system works best for you!
