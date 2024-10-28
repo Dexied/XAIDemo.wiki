@@ -19,3 +19,9 @@ As you see, you must enable bReplicateMovement, bReplicated, set NetUpdateFreque
 ![line](https://github.com/user-attachments/assets/0b9504f7-9a7f-45ec-8076-10686c8eff20)
 
 Each system works well, test and see which system works best for you!
+
+
+![line](https://github.com/user-attachments/assets/0b9504f7-9a7f-45ec-8076-10686c8eff20)
+
+for UE5.4< only: you must disable bEnableSync in XAIMovementComponent to use default replication or if you want use bEnableSync, you must disable bReplicateMovement!
+
