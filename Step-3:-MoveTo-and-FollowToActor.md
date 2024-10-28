@@ -12,5 +12,10 @@ FollowToActor - used to make the XAI follow the TargetActor! Aborted will be cal
 
 ![image](https://github.com/user-attachments/assets/2486f882-6aca-43a8-a7c1-852d1ceb674b)
 
+To stop, use StopFollowToActor
 
-![image](https://github.com/Dexied/XAIDemo/assets/33525453/9153e8f1-43ae-4cb5-9ba2-0d539f5bb8b1)
+![image](https://github.com/user-attachments/assets/10723cf1-d539-4bab-9edb-6f830075db60)
+
+![line](https://github.com/Dexied/XAIDemo/assets/33525453/804431be-ac9b-404e-94d5-8d6f57cd1b01)
+
+MoveTo will automatically stop if you call FollowToActor and vice versa!
