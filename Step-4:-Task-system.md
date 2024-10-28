@@ -34,9 +34,12 @@ Open BP_RandomMoveXAITask and inside you can rewrite the ActivateTask and Deacti
 
 ![image](https://github.com/Dexied/XAIDemo/assets/33525453/6a528e65-ed7f-4690-8e70-60fa6acc54a5)
 
-Let's create a new event and name it MoveAgain, inside it we'll write the logic of pathfinding and MoveToLocation functions:
+Let's create a new event and name it MoveAgain, inside it we'll write the logic of pathfinding and MoveTo functions:
 
-![image](https://github.com/Dexied/XAIDemo/assets/33525453/a64318a6-c863-4a6a-a662-0d0712b622de)
+![image](https://github.com/user-attachments/assets/e91ae818-d8c5-41b9-9b7c-9c3a36e1bbf6)
+
+![image](https://github.com/user-attachments/assets/05459c1e-91d3-4aae-af03-c5046222083e)
+
 
 Then connect on ActivateTask - MoveAgain event, and on DeactivateTask - clear the timer so that MoveTo is not called anymore
 
