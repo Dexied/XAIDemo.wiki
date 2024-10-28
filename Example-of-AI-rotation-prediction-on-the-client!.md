@@ -1,3 +1,7 @@
+**FOR UE5.5> you must use AsyncPhysicsTick instead EventTick!**
+
+![line](https://github.com/Dexied/XAIDemo/assets/33525453/21d1ac7d-4880-4c9f-b962-4f47885725de)
+
 To make the rotation of your AIs more synchronized on server and client - you can make predicted rotation on each side (server, client). To do this you will need to disable bSyncRotation in XAIMovementComponent settings:
 
 ![image](https://github.com/Dexied/XAIDemo/assets/33525453/72b121b7-c7cf-46ce-b0a5-31f891d284a9)
