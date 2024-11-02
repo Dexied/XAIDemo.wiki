@@ -1,4 +1,4 @@
-As of version 5.5, you absolutely must use asynchronous physics!
+As of version 5.4, you absolutely must use asynchronous physics!
 
 Open Project Settings:
 
