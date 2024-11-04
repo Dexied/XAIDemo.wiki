@@ -25,3 +25,6 @@ Each system works well, test and see which system works best for you!
 
 for UE5.3< only: you must disable bEnableSync in XAIMovementComponent to use bReplicateMovement or if you want use bEnableSync, you must disable bReplicateMovement!
 
+![line](https://github.com/user-attachments/assets/0b9504f7-9a7f-45ec-8076-10686c8eff20)
+
+Also you can use SmoothSync plugin to make your AI replication smoother! [Smooth Sync on FAB!](https://www.fab.com/listings/415bb5fc-e58e-4d50-870f-5325c776f51b)
