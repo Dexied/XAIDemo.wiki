@@ -2,6 +2,9 @@
 
 # The vision system was removed in version 5.5!
 **Be sure to remove all XAIVisionComponent and XAIVisionInterface from all classes!**
+
+***
+
 **You can get the improved XVision plugin for free! To do this, write to us in Discord: [https://discord.gg/mqV52Qf](https://discord.gg/mqV52Qf)**
 
 ![line](https://github.com/Dexied/XAIDemo/assets/33525453/dd8d31ad-a19c-42fb-91f5-7b08d2c79a95)
@@ -95,3 +98,6 @@ Open it and let's make three points that XAIVision Component will see. Place poi
 ![line](https://github.com/Dexied/XAIDemo/assets/33525453/dd8d31ad-a19c-42fb-91f5-7b08d2c79a95)
 
 Great, now your AI will see your player
+***
+
+***
