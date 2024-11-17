@@ -1,3 +1,11 @@
+![line](https://github.com/Dexied/XAIDemo/assets/33525453/dd8d31ad-a19c-42fb-91f5-7b08d2c79a95)
+
+# The vision system was removed in version 5.5!
+# Be sure to remove all XAIVisionComponent and XAIVisionInterface from all classes!
+# You can get the improved XVision plugin for free! To do this, write to us in Discord: [https://discord.gg/mqV52Qf](https://discord.gg/mqV52Qf)
+
+![line](https://github.com/Dexied/XAIDemo/assets/33525453/dd8d31ad-a19c-42fb-91f5-7b08d2c79a95)
+
 You can use any vision system for XAIActor, but I've additionally created a very simple and optimized vision system that can make it easier for you to spot enemies.
 
 If you want to use XAIVisionSystem, then open your XAIActor (in my case BP_XAIActor, which I created earlier) and add the XAIVisionComponent component: 
