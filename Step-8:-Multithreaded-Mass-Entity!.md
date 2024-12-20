@@ -2,7 +2,7 @@ In version 5.4, support for MassEntity has been added!
 
 Some XAIMovement functions can be processed in multithreading! To do this, you need to enter a console command: 
 
-for Testing: Press **~** button and enter **"mass.AllowQueryParallelFor 1"** or 0 to disable it!
+for Testing: Press **~** button and enter **"mass.AllowQueryParallelFor 1"** or 0 to disable it! Also you can use mass.FullyParallel to 1 or 0!
 
 ![line](https://github.com/user-attachments/assets/226b284a-fdcc-4ba0-852c-b2142dd54621)
 
