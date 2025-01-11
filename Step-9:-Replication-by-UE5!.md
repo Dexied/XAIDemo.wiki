@@ -1,5 +1,7 @@
 **How to Enable Unreal Engine Replicated Movement:**
 
+**This system will work if TickPhysicsAsync in ProjectSettings enabled!**
+
 1) Go to Class Defaults
 
 ![image](https://github.com/user-attachments/assets/8be6c2a2-2fc6-4470-bbf9-4c6371f1c1f3)
@@ -16,15 +18,13 @@ As you see, you must enable bReplicateMovement, bReplicated, set NetUpdateFreque
 
 ![image](https://github.com/user-attachments/assets/bef9bdd6-0221-47a7-9a55-305154f780cc)
 
-![line](https://github.com/user-attachments/assets/0b9504f7-9a7f-45ec-8076-10686c8eff20)
+4) Open your XAIActor blueprint and unlock Z axis on client side on begin play:
 
-Each system works well, test and see which system works best for you!
+![image](https://github.com/user-attachments/assets/ffe3f4e6-50c9-4079-8b26-1b780f547c7c)
 
 
-![line](https://github.com/user-attachments/assets/0b9504f7-9a7f-45ec-8076-10686c8eff20)
-
-for UE5.3< only: you must disable bEnableSync in XAIMovementComponent to use bReplicateMovement or if you want use bEnableSync, you must disable bReplicateMovement!
-
-![line](https://github.com/user-attachments/assets/0b9504f7-9a7f-45ec-8076-10686c8eff20)
+***
 
 Also you can use MotionReplicator plugin to make your AI replication smoother! [Motion Replicator on FAB!](https://www.fab.com/listings/81b55abe-26e4-4c82-a710-edf16d48ce84)
+
+***
