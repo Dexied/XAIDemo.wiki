@@ -21,9 +21,9 @@
 
 
 
-![line](https://github.com/user-attachments/assets/c5265124-7afe-4119-87d9-5c9fd3b3d6c7)
 
-![line](https://github.com/user-attachments/assets/c5265124-7afe-4119-87d9-5c9fd3b3d6c7)
+***
+***
 
 **Now let's look at XAI with asynchronous physics enabled!**
 
@@ -33,13 +33,9 @@
 ![image](https://github.com/user-attachments/assets/92f09ed5-7328-497d-97ad-dd1ff180a8e3)
 
 
-2) Open XAIActor, select RootCapsuleComponent and unlock the Z axis of rotation!
-
-![image](https://github.com/user-attachments/assets/f7042093-78b7-412d-b76f-571c19085c25)
-
-![image](https://github.com/user-attachments/assets/e66daf90-c6aa-4581-8dd3-fc18185dba25)
-
 
 3) You must call functions to control the physics inside the AsyncPhysicsTick! Also, here's a list of additional functions you can use!
 
 ![image](https://github.com/user-attachments/assets/662ad2fc-06ca-4776-96e0-fcd67015ca7b)
+
+***
