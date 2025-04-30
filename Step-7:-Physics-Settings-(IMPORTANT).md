@@ -34,8 +34,21 @@
 
 
 
-3) You must call functions to control the physics inside the AsyncPhysicsTick! Also, here's a list of additional functions you can use!
+2) You must call functions to control the physics inside the AsyncPhysicsTick! Also, here's a list of additional functions you can use!
 
 ![image](https://github.com/user-attachments/assets/662ad2fc-06ca-4776-96e0-fcd67015ca7b)
 
+
+
+3) In version 5.5 - unlock Rotation Axis Z from RootCapsuleComponent!
+
+![image](https://github.com/user-attachments/assets/4346ed49-b334-4587-964c-3fef674a6d22)
+
+
 ***
+
+You can also disable and enable axis in Runtime with these functions!
+
+![image](https://github.com/user-attachments/assets/92ecb2c9-f8cd-4f81-8dd1-41204f03baaa)
+
+
