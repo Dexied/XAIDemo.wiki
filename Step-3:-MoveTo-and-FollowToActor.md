@@ -6,7 +6,7 @@ To stop a MoveTo move, use the StopMoveTo function
 
 ![image](https://github.com/Dexied/XAIDemo/assets/33525453/868b43d4-ec46-4360-84c4-564d324b54e6)
 
-![line](https://github.com/Dexied/XAIDemo/assets/33525453/804431be-ac9b-404e-94d5-8d6f57cd1b01)
+***
 
 FollowToActor - used to make the XAI follow the TargetActor! Aborted will be called if the distance between XAI and TargetActor is greater than AbortDistance
 
@@ -16,6 +16,14 @@ To stop, use StopFollowToActor
 
 ![image](https://github.com/user-attachments/assets/10723cf1-d539-4bab-9edb-6f830075db60)
 
-![line](https://github.com/Dexied/XAIDemo/assets/33525453/804431be-ac9b-404e-94d5-8d6f57cd1b01)
+***
 
 MoveTo will automatically stop if you call FollowToActor and vice versa!
+
+***
+
+You can also pause for active movement! For example you want to temporarily pause MoveTo or FollowToActor for 1 second, use PauseActiveMovement and UnpauseActiveMovement functions for this purpose!
+
+![image](https://github.com/user-attachments/assets/979f4003-34e5-4e45-9c59-ba63ff1da059)
+
+To stop MoveTo and FollowToActor completely use StopActiveMovement, this will automatically call StopMoveTo and StopFollowToActor!
