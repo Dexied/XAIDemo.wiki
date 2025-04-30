@@ -18,7 +18,7 @@ As you see, you must enable bReplicateMovement, bReplicated, set NetUpdateFreque
 
 ![image](https://github.com/user-attachments/assets/bef9bdd6-0221-47a7-9a55-305154f780cc)
 
-4) Open your XAIActor blueprint and unlock Z axis on client side on begin play:
+4) (FOR 5.4 <) Open your XAIActor blueprint and unlock Z axis on client side on begin play:
 _**function "SetComponentAngularSwing1Motion"!**_
 
 ![image](https://github.com/user-attachments/assets/ffe3f4e6-50c9-4079-8b26-1b780f547c7c)
