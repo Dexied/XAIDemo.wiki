@@ -29,7 +29,5 @@ Great, now restart the project!
 
 ***
 
-Best perfomance console commands!
-
-![image](https://github.com/user-attachments/assets/e7b6470b-b8b6-4c6a-9fab-7790e1818f77)
+Test these commands and see which combination gives you the best FPS.
 
