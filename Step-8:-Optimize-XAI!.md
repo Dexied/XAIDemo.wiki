@@ -34,15 +34,20 @@ Go to ProjectSettings -> Rendering
 <img width="348" height="1297" alt="image" src="https://github.com/user-attachments/assets/5aebf78b-3a88-4d88-b573-59a0ec36fcb5" />
 
 
-<img width="2206" height="1205" alt="image" src="https://github.com/user-attachments/assets/148d4f55-6d91-4751-a24d-11d2027babaa" />
+<img width="1059" height="1012" alt="image" src="https://github.com/user-attachments/assets/69e0cee0-e5d7-45f0-9406-9ccae1fbdd9e" />
 
-<img width="2204" height="1167" alt="image" src="https://github.com/user-attachments/assets/4bd3555e-08f6-48eb-be66-a3d68311e902" />
+<img width="1056" height="1134" alt="image" src="https://github.com/user-attachments/assets/09f554c5-1892-4aed-aa7f-65244ef2f760" />
 
-<img width="2202" height="1137" alt="image" src="https://github.com/user-attachments/assets/b7cc1d73-9ba0-450f-beeb-1b5e8a7ac224" />
+<img width="1057" height="791" alt="image" src="https://github.com/user-attachments/assets/c5709a6b-0905-4bfc-853d-54e70a8940f6" />
 
-<img width="2201" height="1190" alt="image" src="https://github.com/user-attachments/assets/8df862e5-d299-4a9d-b64b-0de75c88dd4d" />
+<img width="1055" height="708" alt="image" src="https://github.com/user-attachments/assets/e615753f-ff3e-4619-8edf-7f73e797d2cf" />
 
-<img width="2202" height="979" alt="image" src="https://github.com/user-attachments/assets/10af2611-7076-4bf4-9571-9665e3523f00" />
+<img width="1055" height="1001" alt="image" src="https://github.com/user-attachments/assets/2ff2f250-947d-4ff0-b189-4036cdb01175" />
+
+<img width="1057" height="949" alt="image" src="https://github.com/user-attachments/assets/4c9259fb-309f-4201-8a4e-d2fe619ac5d3" />
+
+<img width="1053" height="219" alt="image" src="https://github.com/user-attachments/assets/38d16bfd-d998-4879-bd6b-abe40560c881" />
+
 
 ***
 
@@ -52,7 +57,8 @@ If you switch to directX11, your performance will increase, also switch to sm5, 
 
 <img width="337" height="631" alt="image" src="https://github.com/user-attachments/assets/10f584eb-675e-479e-8f9f-1a277df62423" />
 
-<img width="2202" height="621" alt="image" src="https://github.com/user-attachments/assets/b9fe7fb4-e659-4e3b-9f35-c79a35794595" />
+<img width="1077" height="604" alt="image" src="https://github.com/user-attachments/assets/815fa7a7-27b9-457b-9ccd-a05156541f69" />
+
 
 
 ***
