@@ -25,3 +25,60 @@ SkeletalMeshComponent optimized settings:
 
 
 
+3) Optimize Render settings in ProjectSettings! You can significantly increase your FPS by setting the following render settings:
+
+Go to ProjectSettings -> Rendering
+
+<img width="581" height="372" alt="image" src="https://github.com/user-attachments/assets/b763acea-161e-474f-b2a5-8766ec45f173" />
+
+<img width="348" height="1297" alt="image" src="https://github.com/user-attachments/assets/5aebf78b-3a88-4d88-b573-59a0ec36fcb5" />
+
+<img width="2206" height="1205" alt="image" src="https://github.com/user-attachments/assets/148d4f55-6d91-4751-a24d-11d2027babaa" />
+
+<img width="2204" height="1167" alt="image" src="https://github.com/user-attachments/assets/4bd3555e-08f6-48eb-be66-a3d68311e902" />
+
+<img width="2202" height="1137" alt="image" src="https://github.com/user-attachments/assets/b7cc1d73-9ba0-450f-beeb-1b5e8a7ac224" />
+
+<img width="2201" height="1190" alt="image" src="https://github.com/user-attachments/assets/8df862e5-d299-4a9d-b64b-0de75c88dd4d" />
+
+<img width="2202" height="979" alt="image" src="https://github.com/user-attachments/assets/10af2611-7076-4bf4-9571-9665e3523f00" />
+
+***
+
+Go to ProjectSettings -> Windows
+
+If you switch to directX11, your performance will increase, also switch to sm5, which will also increase performance
+
+<img width="337" height="631" alt="image" src="https://github.com/user-attachments/assets/10f584eb-675e-479e-8f9f-1a277df62423" />
+
+<img width="2202" height="621" alt="image" src="https://github.com/user-attachments/assets/b9fe7fb4-e659-4e3b-9f35-c79a35794595" />
+
+
+***
+
+3) Building a project using ProjectLauncher (legacy). Building a project using ProjectLauncher's Shipping version can also improve performance in build:
+
+Add a new build profile to ProjectLauncher:
+
+<img width="570" height="149" alt="image" src="https://github.com/user-attachments/assets/a30d4995-892d-4a6e-86f3-9e362a717f19" />
+
+<img width="1007" height="610" alt="image" src="https://github.com/user-attachments/assets/52f9dd6b-be08-4cf0-a4ec-b99cb96ac0be" />
+
+
+<img width="1328" height="378" alt="image" src="https://github.com/user-attachments/assets/6b45add0-8fc5-4413-945f-927bb2eb782a" />
+
+<img width="1331" height="579" alt="image" src="https://github.com/user-attachments/assets/f8fc378e-37d3-41a9-b841-dbeb2510a5bf" />
+
+<img width="1330" height="834" alt="image" src="https://github.com/user-attachments/assets/a88f4b13-06ef-4534-8af3-fddafa8e45a4" />
+
+<img width="1329" height="455" alt="image" src="https://github.com/user-attachments/assets/9ca02fcb-3888-4768-9f5c-7e3cf6387d33" />
+
+***
+
+4) Optimization of materials! Enable **FullyRough** (for all materials where possible) and disable **ApplyFogging** (for transparent materials only). These options will significantly simplify your materials.
+
+<img width="508" height="1324" alt="image" src="https://github.com/user-attachments/assets/9d340900-40c0-43e5-a0f3-d382f840c24f" />
+
+<img width="508" height="33" alt="image" src="https://github.com/user-attachments/assets/aa7099fa-a518-4ce2-a29d-3f3140e5cce2" />
+
+<img width="508" height="44" alt="image" src="https://github.com/user-attachments/assets/ce2fc6cb-ffd0-401d-854a-1680fd7d2fc8" />
