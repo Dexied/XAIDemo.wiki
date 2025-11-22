@@ -40,7 +40,7 @@
 
 
 
-3) In version 5.5 - unlock Rotation Axis Z from RootCapsuleComponent!
+3) Unlock Rotation Axis Z from RootCapsuleComponent!
 
 ![image](https://github.com/user-attachments/assets/4346ed49-b334-4587-964c-3fef674a6d22)
 
