@@ -26,3 +26,16 @@ Click on ClassDefaults and in the Details pane you will see several XAIActor set
 
 ![image](https://github.com/user-attachments/assets/187962f2-0980-404d-8a13-c88b0024656a)
 
+***
+
+Custom AnimInstance. Create an AnimBlueprint inheriting from XAIAnimInstance. You can use a regular AnimInstance or an XAIAnimInstance. The difference is that XAIAnimInstance already calculates some data in C++, which can improve performance with large numbers of AIs.
+
+<img width="430" height="864" alt="image" src="https://github.com/user-attachments/assets/57357b8e-0573-4c12-b406-fe9f5f909e27" />
+
+
+<img width="425" height="654" alt="image" src="https://github.com/user-attachments/assets/87a486eb-3a93-4b23-ba7a-883b51e9946f" />
+
+Here is a list of available data that you can use:
+
+<img width="343" height="373" alt="image" src="https://github.com/user-attachments/assets/a53046db-ebf6-4460-a1db-815635fdb526" />
+
