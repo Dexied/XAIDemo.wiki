@@ -1,4 +1,4 @@
-# **Support for asynchronous physics has been added in version 5.4 and above!**
+# **XAI runs entirely on asynchronous physics, so you must enable it in the project settings.**
 
 ![line](https://github.com/user-attachments/assets/c5265124-7afe-4119-87d9-5c9fd3b3d6c7)
 
