@@ -10,7 +10,8 @@
 
 2) If you want to change the position or rotation or velocity of an AI within an asynchronous tick, you can do it using these functions
 
-<img width="1533" height="886" alt="image" src="https://github.com/user-attachments/assets/627a3379-8202-4b05-a75d-433f9b2f3966" />
+<img width="1001" height="1072" alt="image" src="https://github.com/user-attachments/assets/ffe568c9-6248-44c5-ac97-a14c41360208" />
+
 
 
 
