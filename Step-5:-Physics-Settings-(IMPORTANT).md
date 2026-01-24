@@ -8,9 +8,9 @@
 
 
 
-2) You must call functions to control the physics inside the AsyncPhysicsTick! Also, here's a list of additional functions you can use!
+2) If you want to change the position or rotation or velocity of an AI within an asynchronous tick, you can do it using these functions
 
-![image](https://github.com/user-attachments/assets/662ad2fc-06ca-4776-96e0-fcd67015ca7b)
+<img width="1533" height="886" alt="image" src="https://github.com/user-attachments/assets/627a3379-8202-4b05-a75d-433f9b2f3966" />
 
 
 
