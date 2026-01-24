@@ -18,7 +18,7 @@ Then click on the Edit button to the right of Windows:
 
 Then click on the plus sign under Uncategorized and type this console command there and then set it to true:
 
-![image](https://github.com/user-attachments/assets/edeb238f-914d-4f2a-bca3-9e14c272f81f)
+<img width="554" height="121" alt="image" src="https://github.com/user-attachments/assets/eb473eff-4903-4f53-9e62-dc4efaabd90a" />
 
 Then close the window and click Save as Default on the right!
 
