@@ -1,7 +1,7 @@
 ***
 ***
 
-Use the **``IsServer``** function together with **``Branch``** instead of the SwitchHasAuthority macro
+Use the **``IsServer``** function together with **``Branch``** instead of the **``SwitchHasAuthority``** macro
 
 * <img width="501" height="293" alt="image" src="https://github.com/user-attachments/assets/05073e6a-ff63-4650-9562-2c2d4b073e7f" />
 
