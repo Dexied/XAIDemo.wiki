@@ -1,8 +1,9 @@
-You can use MoveTo function to move the AI. 
+1. You can use MoveTo function to move the AI. 
 
-![image](https://github.com/user-attachments/assets/0956c314-b58a-4956-bb20-f6ed27dd3da5)
+<img width="1388" height="589" alt="image" src="https://github.com/user-attachments/assets/817ec724-ff60-4dcd-b84a-679920097cc1" />
 
-To stop a MoveTo, use the StopMoveTo function
+
+2. To stop a MoveTo, use the StopMoveTo function
 
 ![image](https://github.com/Dexied/XAIDemo/assets/33525453/868b43d4-ec46-4360-84c4-564d324b54e6)
 
