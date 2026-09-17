@@ -2,6 +2,7 @@
 
 <img width="1388" height="589" alt="image" src="https://github.com/user-attachments/assets/817ec724-ff60-4dcd-b84a-679920097cc1" />
 
+***
 
 2. To stop a MoveTo, use the StopMoveTo function
 
@@ -9,11 +10,13 @@
 
 ***
 
-FollowToActor - used to make the XAI follow the TargetActor! Aborted will be called if the distance between XAI and TargetActor is greater than AbortDistance
+3. FollowToActor - used to make the XAI follow the TargetActor! Aborted will be called if the distance between XAI and TargetActor is greater than AbortDistance
 
 ![image](https://github.com/user-attachments/assets/2486f882-6aca-43a8-a7c1-852d1ceb674b)
 
-To stop, use StopFollowToActor
+*** 
+
+4. To stop, use StopFollowToActor
 
 ![image](https://github.com/user-attachments/assets/10723cf1-d539-4bab-9edb-6f830075db60)
 
