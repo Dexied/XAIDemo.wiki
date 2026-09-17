@@ -34,6 +34,9 @@ You can also pause for active movement! For example you want to temporarily paus
 
 To stop MoveTo and FollowToActor completely use StopActiveMovement, this will automatically call StopMoveTo and StopFollowToActor!
 
+***
+***
+
 # Filters
 
 Three filters are currently available: XAINavigationQueryFilter, XAIArcNavigationQueryFilter, XAIZigZagNavigationQueryFilter.
