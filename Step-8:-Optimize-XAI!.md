@@ -23,7 +23,7 @@ SkeletalMeshComponent optimized settings:
 
 <img width="646" height="709" alt="image" src="https://github.com/user-attachments/assets/94cc3659-63ff-4641-80c9-926cef416c56" />
 
-
+***
 
 3) Optimize Render settings in ProjectSettings! You can significantly increase your FPS by setting the following render settings:
 
