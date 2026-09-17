@@ -1,3 +1,16 @@
+***
+***
+
+Use the **``IsServer``** function together with **``Branch``** instead of the SwitchHasAuthority macro
+
+* <img width="501" height="293" alt="image" src="https://github.com/user-attachments/assets/05073e6a-ff63-4650-9562-2c2d4b073e7f" />
+
+
+***
+***
+
+
+
 XAITask is an object that will help to separate the AI logic a bit, for example so that you don't have to write it every time in every AI.
 
 XAITask is created using the CreateXAITaskObject function **(Be sure to write the created XAITaskObject to a variable so that the garbage collector does not destroy the object)**:
