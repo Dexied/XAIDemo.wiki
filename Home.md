@@ -67,11 +67,19 @@ Configure the collision in RootCapsuleComponent
 
 ***
 
-Enable replication in Class Defaults
+Enable replication in **``Class Defaults``**
 
 * <img width="798" height="132" alt="image" src="https://github.com/user-attachments/assets/2bfb922a-3463-4642-8149-fd96a8a4dec0" />
 
 * <img width="532" height="448" alt="image" src="https://github.com/user-attachments/assets/24c3e421-5d7d-4e69-bdc7-ad5de2edf2c8" />
+
+***
+
+Enablde **``DrawDebugPath``** in **``Class Defaults``**
+
+* <img width="795" height="146" alt="image" src="https://github.com/user-attachments/assets/d252a9b1-7949-4eab-9784-fa29d9adc212" />
+
+* <img width="473" height="133" alt="image" src="https://github.com/user-attachments/assets/9e061e2c-d58b-4072-b9d5-3bdb5c386c82" />
 
 ***
 
@@ -85,3 +93,16 @@ Go to the Event Graph and add movement logic on BeginPlay
 
 * <img width="1324" height="1001" alt="image" src="https://github.com/user-attachments/assets/e52a91b2-5056-4ca1-85e2-e5580fad0318" />
 
+***
+
+## Set the **``GameViewportClient``** in **``Project Settings``** to **``XAIGameViewportClient``**
+
+* <img width="924" height="570" alt="image" src="https://github.com/user-attachments/assets/37f44383-afdb-4a93-9e6d-7ff5a4bb2d77" />
+
+***
+
+## Add your XAIActor Blueprint with navigation to the level and test it
+
+* <img width="910" height="829" alt="image" src="https://github.com/user-attachments/assets/fdfbe67e-2a46-4fd4-b4b2-574f9aab399c" />
+
+* <img width="1028" height="833" alt="image" src="https://github.com/user-attachments/assets/e4cdf10d-8280-42c8-a6f7-1a2096793549" />
