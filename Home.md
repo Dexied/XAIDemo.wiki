@@ -1,8 +1,6 @@
 Welcome to the **XAI** wiki! (Documentation is up to date for version 5.8)
 
-Here you can learn how to use the XAI plugin. 
-On the right you can switch between the documentation steps!
-
+Here you can learn how to use the XAI plugin. On the right you can switch between the documentation steps!
 If you need more help, message me on Discord: [Discord](https://discord.gg/mqV52Qf)
 
 
@@ -27,7 +25,7 @@ Open **``Project Settings``** and enable asynchronous physics and Physics Predic
 
 ***
 
-## Create a new Blueprint based on XAIActor
+## Create a new **``Blueprint``** based on **``XAIActor``**
 
 * <img width="396" height="630" alt="image" src="https://github.com/user-attachments/assets/5e7cb699-8bc1-49f2-aa71-9f40ad67f3f3" />
 
@@ -51,7 +49,7 @@ Open **``Project Settings``** and enable asynchronous physics and Physics Predic
 
 ***
 
-Set FloorObjectTypes to match those of the surface your AI will walk on
+Set **``FloorObjectTypes``** to match those of the surface your AI will walk on
 
 * <img width="359" height="274" alt="image" src="https://github.com/user-attachments/assets/b3cbd73d-c978-4dd5-bb94-039c2fa322d6" />
 
@@ -59,7 +57,7 @@ Set FloorObjectTypes to match those of the surface your AI will walk on
 
 ***
 
-Configure the collision in RootCapsuleComponent
+Configure the collision in **``RootCapsuleComponent``**
 
 * <img width="356" height="283" alt="image" src="https://github.com/user-attachments/assets/4502fefb-fac6-43b2-a98f-b3aaa820a581" />
 
@@ -85,7 +83,7 @@ Enablde **``DrawDebugPath``** in **``Class Defaults``**
 
 ## Move to a random location
 
-Go to the Event Graph and add movement logic on BeginPlay
+Go to the **``Event Graph``** and add movement logic on **``BeginPlay``**
 
 * <img width="107" height="174" alt="image" src="https://github.com/user-attachments/assets/ffa1e9bf-49f8-4bbe-bd57-fa7f9a6a3421" />
 
@@ -95,7 +93,7 @@ Go to the Event Graph and add movement logic on BeginPlay
 
 ***
 
-## Set the **``GameViewportClient``** in **``Project Settings``** to **``XAIGameViewportClient``**
+## Set the ``GameViewportClient`` in ``Project Settings`` to ``XAIGameViewportClient``
 
 * <img width="924" height="570" alt="image" src="https://github.com/user-attachments/assets/37f44383-afdb-4a93-9e6d-7ff5a4bb2d77" />
 
