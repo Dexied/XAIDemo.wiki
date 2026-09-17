@@ -10,7 +10,7 @@
 
 ![image](https://github.com/user-attachments/assets/36d0b0c3-24c7-4bcc-b0c2-886920c1559a)
 
-As you see, you must enable bReplicateMovement, bReplicated, set NetUpdateFrequency 20, and set PhysicsReplicationMode to ***Default*** or  ***PredictiveInterpolation(WIP)*** (PredictiveInterpolation work only in 5.5>)! I recommend using PredictiveInterpolation(WIP) for 5.5!
+As you see, you must enable bReplicateMovement, bReplicated, set NetUpdateFrequency 20, and set PhysicsReplicationMode to ***Default*** or  ***PredictiveInterpolation(WIP)*** (PredictiveInterpolation work only in 5.5>)!
 
 3) Open ProjectSettings and open Physics page and enable ***EnablePhysicsPrediction*** option!
 
