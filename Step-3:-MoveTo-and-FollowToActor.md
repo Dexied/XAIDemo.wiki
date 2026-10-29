@@ -37,7 +37,7 @@ To stop MoveTo and FollowToActor completely use StopActiveMovement, this will au
 ***
 ***
 
-# Filters
+# Filters 5.7 and <
 
 Three filters are currently available: XAINavigationQueryFilter, XAIArcNavigationQueryFilter, XAIZigZagNavigationQueryFilter.
 
@@ -67,3 +67,17 @@ To use the filters, create a new Blueprint from the desired filter and configure
 * <img width="1060" height="563" alt="image" src="https://github.com/user-attachments/assets/9a23b97c-1c7b-4896-95dc-59202f4e3064" />
 
 Now your AI will create a unique path
+
+
+# Filters 5.8 and >
+
+> Inside your XAIActor, call MoveTo and select one of the filters (XAINavigationQueryFilter, XAIArcNavigationQueryFilter, XAIZigZagNavigationQueryFilter).
+> > <img width="479" height="702" alt="image" src="https://github.com/user-attachments/assets/cccb6dc2-fece-4a6d-b9d7-833acffe293d" />
+
+> Now the XAINavigationQueryFilterInterface is already built into your XAIActor; you need to override one of the functions (GetXAIArcNavigationQueryFilterSettings or GetXAIZigZagNavigationQueryFilterSettings)
+
+> > <img width="385" height="226" alt="image" src="https://github.com/user-attachments/assets/c0c49be2-6ce6-427c-a4e3-9aed4678302e" />
+
+> > <img width="1008" height="478" alt="image" src="https://github.com/user-attachments/assets/43410fab-7fda-40f7-badd-7f4c5cfefef7" />
+
+> That's it! This is done for convenience and so that your parameters can be more dynamic!
